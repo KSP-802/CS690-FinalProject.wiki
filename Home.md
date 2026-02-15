@@ -115,7 +115,7 @@ Functional Requirements:
 
 The prototype demonstrates the planned console interface, navigation flow, and key user interactions.
 
-- [Prototype Page](Prototype)
+- [[Prototype Page](Prototype)](https://github.com/KSP-802/CS690-FinalProject/wiki/Prototype)
 
 ---
 
