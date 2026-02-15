@@ -100,6 +100,16 @@ Functional Requirements:
 - [NFR-03: Usability through simple menu navigation](https://github.com/KSP-802/CS690-FinalProject/issues/13)  
   A consistent and easy navigation structure ensures users can interact with the system efficiently without confusion.
 
+- [NFR-04: Reliability — Prevent Loss of Reading Session Data](https://github.com/KSP-802/CS690-FinalProject/issues/14)
+
+- [NFR-05: Performance — Quick Application Load and Dashboard Response](https://github.com/KSP-802/CS690-FinalProject/issues/15)
+
+Fast response times improve usability and encourage consistent use. Since Oliver may interact with the system frequently throughout the day, quick loading and dashboard calculations help maintain a smooth experience.
+
+
+This requirement is important because session tracking is central to Oliver’s goal of measuring time spent reading. Ensuring session data is stored reliably prevents loss of progress information and maintains user confidence in the system.
+
+
 ---
 
 ## Constraints
