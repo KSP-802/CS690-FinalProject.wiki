@@ -24,6 +24,12 @@ Oliver wants a way to:
 - No visibility into reading progress or time investment
 - Lack of motivation from measurable goals
 
+
+## Design Navigation (Quick Links)
+- [Domain Model](#domain-model-class-diagram)
+- [Activity Diagrams](#activity-diagrams)
+- [UI Design](#user-interface-design)
+- [Architecture](#architecture)
 ---
 
 ## Business Requirement
