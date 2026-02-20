@@ -164,5 +164,6 @@ This feature provides motivation and insight but depends on previously collected
 The prioritization is based on delivering core user value first. Features that allow users to capture and store reading information are implemented before analytical or organizational features. This ensures the application remains functional and useful even in early iterations.
 
 ---
-
+### Domain Model (Class Diagram)
+<img width="1030" height="648" alt="Domain Model" src="https://github.com/user-attachments/assets/6d56c057-2956-46ae-a514-5c9b069fb28b" />
 
