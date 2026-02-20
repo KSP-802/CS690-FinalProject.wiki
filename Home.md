@@ -188,3 +188,8 @@ articles, categories, reading sessions, and yearly goals along with their relati
 ## UC05
 <img width="916" height="712" alt="UC05_Dashboard goals" src="https://github.com/user-attachments/assets/4258cded-fc3b-48e3-9c00-8e1ff4cbde79" />
 
+
+---
+### Architecture
+<img width="2850" height="1444" alt="Architecture" src="https://github.com/user-attachments/assets/5d0ab5d6-1ea8-451e-9f90-bce25ea6e3d4" />
+
