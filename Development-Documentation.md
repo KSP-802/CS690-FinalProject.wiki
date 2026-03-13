@@ -1,28 +1,72 @@
+# Development Documentation
+
 Project Overview
 
-Oliver's Learning Tracker is a .NET 10 console application developed in C#. The goal of the project is to provide a simple tool for organizing reading materials and tracking reading progress.
+Oliver's Learning Tracker is a .NET 10 console application written in C#.
 
-Architecture
+It helps users:
 
-The system currently consists of a single console application containing the following classes:
+• Track books
+• Save learning articles
+• Log reading sessions
+
+---------------------------------
+
+Project Structure
+
+src/OliversLearningTracker
 
 Program.cs
-Contains the application workflow and menu logic.
+Handles menu navigation and application flow.
 
 Book.cs
 Represents a book stored in the reading list.
 
 Article.cs
-Represents an online article saved for later reading.
+Represents an online article saved for later learning.
 
 ReadingSession.cs
-Represents a reading session with start time, end time, and pages read.
+Tracks reading time and pages read.
 
-Data Storage
+---------------------------------
 
-For Iteration 1, all data is stored in memory using lists:
-- List<Book>
-- List<Article>
-- List<ReadingSession>
+How to Set Up Development Environment
 
-Future iterations could introduce persistent storage such as JSON files or a database.
+1 Clone the repository
+
+git clone https://github.com/KSP-802/CS690-FinalProject.git
+
+2 Navigate to the project
+
+cd CS690-FinalProject/src/OliversLearningTracker
+
+3 Build the project
+
+dotnet build
+
+4 Run the application
+
+dotnet run
+
+---------------------------------
+
+Creating a Release
+
+1 Commit all changes
+
+git add .
+git commit -m "Update"
+
+2 Push to GitHub
+
+git push origin main
+
+3 Create a release on GitHub
+
+Navigate to:
+
+GitHub → Releases → Create New Release
+
+Example:
+
+v1.0.0
