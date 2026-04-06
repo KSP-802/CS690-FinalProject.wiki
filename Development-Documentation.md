@@ -50,23 +50,6 @@ dotnet run
 
 ---------------------------------
 
-Creating a Release
-
-1 Commit all changes
-
-git add .
-git commit -m "Update"
-
-2 Push to GitHub
-
-git push origin main
-
-3 Create a release on GitHub
-
-Navigate to:
-
-GitHub → Releases → Create New Release
-
 ## 4 Create a Release on GitHub
 
 1. Open your repository in GitHub:
