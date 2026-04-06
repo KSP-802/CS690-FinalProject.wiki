@@ -12,21 +12,57 @@ It helps users:
 
 ---------------------------------
 
-Project Structure
+## Project Structure
 
 src/OliversLearningTracker
 
-Program.cs
-Handles menu navigation and application flow.
+### Models
+- Book.cs
+  - Represents a book stored in the reading list.
+- Article.cs
+  - Represents an article saved for later learning.
+- ReadingSession.cs
+  - Stores start time, end time, and pages read.
 
-Book.cs
-Represents a book stored in the reading list.
+### Services
+- LibraryService.cs
+  - Handles:
+    - AddBook
+    - ViewBooks
+    - DeleteBook
+    - SearchBooks
+    - AddArticle
+    - ViewArticles
 
-Article.cs
-Represents an online article saved for later learning.
+- ReadingService.cs
+  - Handles:
+    - StartSession
+    - EndSession
+    - GetSessions
+    - GetTotalPagesRead
 
-ReadingSession.cs
-Tracks reading time and pages read.
+### UI
+- Menu.cs
+  - Displays the console menu
+
+### Program
+- Program.cs
+  - Connects the menu to the service layer and controls application flow
+
+## Modular Design
+
+Version 2 separates the application into modules.
+
+This improves:
+- readability
+- maintainability
+- testing
+- organization
+
+Instead of placing all logic in Program.cs, Version 2 separates:
+- data models
+- business logic
+- menu display
 
 ---------------------------------
 
