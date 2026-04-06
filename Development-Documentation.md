@@ -67,6 +67,54 @@ Navigate to:
 
 GitHub → Releases → Create New Release
 
+## 4 Create a Release on GitHub
+
+1. Open your repository in GitHub:
+https://github.com/KSP-802/CS690-FinalProject
+
+2. On the right side of the repository page, locate the "Releases" section.
+
+3. Click:
+Create a new release
+
+4. In the Tag field enter:
+
+v2.0.0
+
+5. In the Release title field enter:
+
+Version 2.0.0 – Modular and Tested Update
+
+6. In the description box paste:
+
+Version 2.0.0 introduces modular structure and additional functionality.
+
+New modules:
+- LibraryService
+- ReadingService
+- Menu
+
+Additional functional requirements:
+- Delete Book
+- Search Books
+- View Reading History
+- View Total Pages Read
+
+Documentation updated:
+- User Documentation
+- Development Documentation
+- Deployment Documentation
+
+Tests added for:
+- LibraryService
+- ReadingService
+- Menu
+
+7. If you created a zip file or published executable, drag it into the Attach binaries area.
+
+8. Click:
+Publish release
+
 Example:
 
-v1.0.0
+v2.0.0
