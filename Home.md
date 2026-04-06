@@ -36,6 +36,12 @@ Oliver wants a way to:
 
 **BR-01:** The system shall help learners track books and articles they consume, organize learning resources into categories, log reading sessions, and monitor yearly progress goals using a console-based application so they can avoid duplicated reading, improve organization, and feel more accomplished.
 
+## Documentation
+- [[User Documentation]]
+- [[Development Documentation]]
+- [[Deployment Documentation]]
+- [[Version 2 Functional Requirements]]
+
 ---
 
 ## Use Cases and Functional Requirements
