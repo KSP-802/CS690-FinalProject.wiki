@@ -50,7 +50,7 @@ dotnet run
 
 ---------------------------------
 
-## 4 Create a Release on GitHub
+Create a Release on GitHub
 
 1. Open your repository in GitHub:
 https://github.com/KSP-802/CS690-FinalProject
