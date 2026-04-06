@@ -31,22 +31,43 @@ dotnet build
 
 dotnet run
 
+6. Run the tests
+
+dotnet test
+
+This command should display that all tests passed successfully.
+
+The tests verify:
+- Book management functions
+- Reading session functions
+- Menu display functions
+
 ---------------------------------
 
-Option 2 – Run Using Published Executable
+## Option 2 – Run Using Published Executable
 
-1. Download the release from GitHub
+1. Open the Releases page:
 
 https://github.com/KSP-802/CS690-FinalProject/releases
 
-2. Extract the downloaded zip file.
+2. Download the Version 2 release zip file:
+v2.0.0
 
-3. Navigate to the extracted folder.
+3. Extract the downloaded zip file.
 
-4. Run the application
+4. Open terminal in the extracted folder.
+
+5. Run:
 
 dotnet OliversLearningTracker.dll
 
 ---------------------------------
 
-This will start the console menu where users can manage books, articles, and reading sessions.
+This will start the console menu where users can:
+- manage books
+- delete books
+- search books
+- save articles
+- track reading sessions
+- view reading history
+- view total pages read
