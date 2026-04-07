@@ -137,3 +137,47 @@ Publish release
 Example:
 
 v2.0.0
+
+## Testing Instructions
+
+Version 2 includes a separate test project:
+
+- `OliversLearningTracker.Tests`
+
+This test project contains unit tests for the main modules of the application:
+
+- `LibraryServiceTests.cs`
+- `ReadingServiceTests.cs`
+- `MenuTests.cs`
+
+### What is being tested
+
+#### LibraryService
+Tests verify:
+- books can be added
+- books can be deleted
+- book search returns correct matches
+
+#### ReadingService
+Tests verify:
+- a reading session can be started
+- ending a session without an active session returns the correct message
+- ending an active session saves the session correctly
+- total pages read is calculated correctly
+
+#### Menu
+Tests verify:
+- the menu class can be created successfully
+
+---
+
+### How to run tests
+
+1. Open terminal
+2. Navigate to the repository root:
+
+```bash
+cd CS690-FinalProject
+
+dotnet test CS690-FinalProject.slnx
+
