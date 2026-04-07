@@ -71,3 +71,18 @@ This will start the console menu where users can:
 - track reading sessions
 - view reading history
 - view total pages read
+
+---------------------------------
+
+## Option 3 – Run Using Prebuilt Application (Recommended)
+
+1. Download the release:
+https://github.com/KSP-802/CS690-FinalProject/releases
+
+2. Extract the zip file
+
+3. Navigate to the publish folder
+
+4. Run the application:
+
+dotnet OliversLearningTracker.dll
