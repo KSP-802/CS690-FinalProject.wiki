@@ -1,76 +1,83 @@
-Oliver's Learning Tracker is a console-based application designed to help users organize books, save learning articles, and track reading sessions.
+# User Documentation
 
-Starting the Application
+Oliver’s Learning Tracker is a console-based application that helps users organize books, save learning articles, track reading sessions, manage categories, and monitor yearly goals and reading statistics.
+
+## Starting the Application
 
 1. Clone the repository:
+
 git clone https://github.com/KSP-802/CS690-FinalProject.git
 
 2. Navigate to the project folder:
+
 cd CS690-FinalProject/src/OliversLearningTracker
 
 3. Run the application:
-dotnet run
 
-Main Menu Options
+dotnet run
 
 ## Main Menu Options
 
-1 Add Book  
-Allows the user to store a new book in the reading list.
+1. Add Book
+2. View Books
+3. Mark Book Completed
+4. Add Article
+5. View Articles
+6. Create Category
+7. Assign Category
+8. Start Reading Session
+9. End Reading Session
+10. View Yearly Statistics
+11. Set Yearly Goal
+12. Delete Book
+13. Search Books
+14. View Reading History
+15. View Total Pages Read
+16. Exit
 
-2 View Books  
-Displays all saved books with author and page count.
+## Feature Descriptions
 
-3 Add Article  
-Allows the user to save an article URL for future learning.
+### Add Book
+Stores a new book in the reading list.
 
-4 View Articles  
-Displays all saved articles and their URLs.
+### View Books
+Displays all saved books.
 
-5 Start Reading Session  
-Begins tracking reading time for a selected book.
+### Mark Book Completed
+Allows the user to mark a book as completed and record a completion date.
 
-6 End Reading Session  
+### Add Article
+Saves a learning article with title and URL.
+
+### View Articles
+Displays all saved articles.
+
+### Create Category
+Creates a category or topic for organizing books and articles.
+
+### Assign Category
+Assigns a category to a selected book or article.
+
+### Start Reading Session
+Begins a reading session for a selected book.
+
+### End Reading Session
 Stops the active reading session and records pages read.
 
-7 Delete Book  
-Allows the user to remove a book from the reading list by Book ID.
+### View Yearly Statistics
+Displays yearly statistics such as books completed and hours/pages read.
 
-8 Search Books  
-Allows the user to search for books by entering part of a title.
+### Set Yearly Goal
+Allows the user to define a yearly reading goal.
 
-9 View Reading History  
-Displays all completed reading sessions including:
-- Book title
-- Start time
-- End time
-- Pages read
+### Delete Book
+Removes a book from the reading list.
 
-10 View Total Pages Read  
-Displays the total number of pages read across all reading sessions.
+### Search Books
+Searches books by title keyword.
 
-11 Exit  
-Closes the application.
+### View Reading History
+Displays all completed reading sessions.
 
-## Version 2 Features
-
-Version 2 adds four additional functional requirements:
-
-- Delete Book
-- Search Books
-- View Reading History
-- View Total Pages Read
-
-## Screenshots to Include
-
-Add screenshots showing:
-
-1. Main menu with all 11 options
-
-2. Deleting a book
-
-3. Searching for a book
-
-4. Reading history output
-
-5. Total pages read output
+### View Total Pages Read
+Displays total pages read across all reading sessions.
